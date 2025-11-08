@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510379325241",
+    "project_id": "fir-authb6",
+    "storage_bucket": "fir-authb6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510379325241:android:fc5b01063370cff4d01ae8",
+        "android_client_info": {
+          "package_name": "org.freedu.firebaseauthb6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJBr6wlPoK52TwKY7IYPyAWHjcmtELwVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
